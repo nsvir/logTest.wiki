@@ -1,5 +1,3 @@
-# Testing a mobile App
-
 Using SpiTest you can test a mobile application, using the logs retrieved from the beta-testers.
 To test any system we need two pieces of information, the log file and the test file that identify the log scenarios.
 
@@ -94,4 +92,3 @@ def authenticate(user):
 
 
 ### To Do
-
